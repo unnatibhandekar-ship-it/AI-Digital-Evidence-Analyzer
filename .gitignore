@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+evidence.db
+uploads/*
+reports/*
+
+.env
